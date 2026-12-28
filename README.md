@@ -2,7 +2,13 @@
 
 考研 AI 学习助手 — 基于 AI 的智能学习规划与复盘桌面客户端。
 
-> 应用正处于快速迭代阶段，可能存在一些问题，但每一次更新都在持续打磨与修复。建议保持应用更新到最新版本，以便第一时间体验新功能与各类修复。可通过应用内「设置 → 检查更新」或在 [Releases](https://github.com/Wenjiugugugu/StudyAgent-client/releases) 页面下载最新安装包。
+> **StudyAgent 暂时不再维护。**
+>
+> 感谢你使用 StudyAgent，祝你考研顺利。
+>
+> 有缘再见。
+
+已发布的安装包仍可在 [Releases](https://github.com/Wenjiugugugu/StudyAgent-client/releases) 页面下载。
 
 ## 功能概览
 
